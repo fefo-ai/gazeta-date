@@ -8,16 +8,9 @@
   {"n": "Go4IT", "cat": "Tech & AI", "url": "https://www.go4it.ro/feed/"},
   {"n": "The Verge", "cat": "Tech & AI", "url": "https://www.theverge.com/rss/index.xml"},
   {"n": "Hollywood Reporter", "cat": "Entertainment", "url": "https://www.hollywoodreporter.com/feed/"},
-  {"n": "Click!", "cat": "Entertainment", "url": "https://www.click.ro/rss"},
-  {"n": "Viva", "cat": "Entertainment", "url": "https://www.viva.ro/rss"},
-  {"n": "Libertatea Showbiz", "cat": "Entertainment", "url": "https://www.libertatea.ro/entertainment/feed"},
   {"n": "Wowbiz", "cat": "Entertainment", "url": "https://www.wowbiz.ro/rss"},
   {"n": "Vogue", "cat": "Lifestyle", "url": "https://www.vogue.com/feed/rss"},
-  {"n": "Elle", "cat": "Lifestyle", "url": "https://www.elle.ro/feed/"},
-  {"n": "Garbo", "cat": "Lifestyle", "url": "https://www.garbo.ro/feed/"},
   {"n": "Csid", "cat": "Lifestyle", "url": "https://www.csid.ro/rss/"},
-  {"n": "Avantaje", "cat": "Lifestyle", "url": "https://www.avantaje.ro/rss"},
-  {"n": "Eva", "cat": "Lifestyle", "url": "https://www.eva.ro/rss"},
   {"n": "Europa FM", "cat": "Muzică", "url": "https://www.europafm.ro/feed/"},
   {"n": "Billboard", "cat": "Muzică", "url": "https://www.billboard.com/feed/"},
   {"n": "Rolling Stone", "cat": "Muzică", "url": "https://www.rollingstone.com/music/feed/"},
@@ -29,8 +22,5 @@
   {"n": "Euronews", "cat": "Internațional", "url": "https://www.euronews.com/rss?level=theme&name=news"},
   {"n": "Variety", "cat": "Filme & Seriale", "url": "https://variety.com/feed/"},
   {"n": "Deadline", "cat": "Filme & Seriale", "url": "https://deadline.com/feed/"},
-  {"n": "Collider", "cat": "Filme & Seriale", "url": "https://collider.com/feed/"},
-  {"n": "Cinemarx", "cat": "Filme & Seriale", "url": "https://www.cinemarx.ro/rss"},
-  {"n": "Cinemagia", "cat": "Filme & Seriale", "url": "https://www.cinemagia.ro/rss/stiri"},
-  {"n": "FilmSerial", "cat": "Filme & Seriale", "url": "https://www.cinemagia.ro/rss/"}
+  {"n": "Collider", "cat": "Filme & Seriale", "url": "https://collider.com/feed/"}
 ]
